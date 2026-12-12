@@ -1170,6 +1170,10 @@ AECO stands for Architecture, Engineering, Construction, and Operations. It refe
   Browser-based 360° virtual tour tool that links 360° photos (from a 360° camera or phone) or 360° renders from any 3D software into a walkable tour, shared as one link that opens on phones, desktops and VR headsets, or embedded on a web page. Used for presenting unbuilt designs to clients and documenting spaces room by room. Free plan up to 30 scenes at 8K; paid plans add 16K, more scenes, custom branding and password-protected tours. It does not generate 3D models.
   *Website: [prewalk.co](https://prewalk.co/)*
 
+- **SpecFlight P6 XER Checker**
+  Free browser-based Primavera P6 `.xer` schedule checker that validates updates against Caltrans 8-1.02, TxDOT Item 8, and USACE UFGS 01 32 01.00 10 rules locally with no file uploads.
+  *Website: [specflight.truelinekits.com](https://specflight.truelinekits.com/check/)*
+
 ## Cost Estimation & Quantity Takeoff
 
 - **BidWright**
