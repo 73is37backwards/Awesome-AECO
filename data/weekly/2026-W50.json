@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "week": "2026-W50",
- "generated_at": "2026-12-12T20:26:35Z",
+ "generated_at": "2026-12-12T20:29:52Z",
  "entries": {
   "3d-city-database": {
    "name": "3D City Database",
@@ -37,6 +37,12 @@
    "name": "ACadSharp",
    "category": "CAD (Computer-Aided Design)",
    "stars": 957,
+   "archived": false
+  },
+  "acp-pre-fabrication-checklist": {
+   "name": "ACP Pre-Fabrication Checklist",
+   "category": "Project Management & Scheduling",
+   "stars": 0,
    "archived": false
   },
   "aec-model-bridge": {
@@ -1709,6 +1715,12 @@
   },
   "specbooklog": {
    "name": "SpecBookLog",
+   "category": "Project Management & Scheduling",
+   "stars": null,
+   "archived": false
+  },
+  "specflight-p6-xer-checker": {
+   "name": "SpecFlight P6 XER Checker",
    "category": "Project Management & Scheduling",
    "stars": null,
    "archived": false
