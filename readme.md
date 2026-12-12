@@ -1174,6 +1174,10 @@ AECO stands for Architecture, Engineering, Construction, and Operations. It refe
   Free browser-based Primavera P6 `.xer` schedule checker that validates updates against Caltrans 8-1.02, TxDOT Item 8, and USACE UFGS 01 32 01.00 10 rules locally with no file uploads.
   *Website: [specflight.truelinekits.com](https://specflight.truelinekits.com/check/)*
 
+- **ACP Pre-Fabrication Checklist**
+  CC BY 4.0 documentation toolkit for carrying one aluminium composite panel project record through technical-submittal, pre-fabrication, finish-control, receiving, handover and first-panel review stages. Includes reusable Markdown and CSV records, a worked hypothetical example and automated link and interface checks.
+  *GitHub: [jacobzrkl-dot/acp-pre-fabrication-checklist](https://github.com/jacobzrkl-dot/acp-pre-fabrication-checklist)*
+
 ## Cost Estimation & Quantity Takeoff
 
 - **BidWright**
