@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "week": "2026-W51",
- "generated_at": "2026-12-14T19:58:28Z",
+ "generated_at": "2026-12-14T20:12:29Z",
  "entries": {
   "3d-city-database": {
    "name": "3D City Database",
@@ -726,7 +726,7 @@
   "gdal": {
    "name": "GDAL",
    "category": "GIS & Mapping",
-   "stars": 6206,
+   "stars": 6207,
    "archived": false
   },
   "geoeq": {
@@ -1197,6 +1197,12 @@
    "stars": 373,
    "archived": false
   },
+  "msp-export": {
+   "name": "msp-export",
+   "category": "Project Management & Scheduling",
+   "stars": 2,
+   "archived": false
+  },
   "navisworks-add-in-manager": {
    "name": "Navisworks Add-in Manager",
    "category": "Revit Plugins & Extensions",
@@ -1344,7 +1350,7 @@
   "openproject": {
    "name": "OpenProject",
    "category": "Project Management & Scheduling",
-   "stars": 18298,
+   "stars": 18300,
    "archived": false
   },
   "openquake-engine": {
@@ -1362,7 +1368,7 @@
   "opensees": {
    "name": "OpenSees",
    "category": "Simulation & Analysis",
-   "stars": 873,
+   "stars": 874,
    "archived": false
   },
   "openseespy": {
@@ -1536,7 +1542,7 @@
   "pyrevit": {
    "name": "pyRevit",
    "category": "Revit Plugins & Extensions",
-   "stars": 2129,
+   "stars": 2130,
    "archived": false
   },
   "pyswmm": {
@@ -1951,6 +1957,12 @@
    "name": "xerparser",
    "category": "Project Management & Scheduling",
    "stars": 38,
+   "archived": false
+  },
+  "zea-4d-schedule-viewer": {
+   "name": "Zea 4D Schedule Viewer",
+   "category": "Project Management & Scheduling",
+   "stars": 4,
    "archived": false
   },
   "zexus": {
