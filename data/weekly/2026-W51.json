@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "week": "2026-W51",
- "generated_at": "2026-12-14T19:53:22Z",
+ "generated_at": "2026-12-14T19:58:28Z",
  "entries": {
   "3d-city-database": {
    "name": "3D City Database",
@@ -183,6 +183,12 @@
    "stars": 251,
    "archived": false
   },
+  "bid-revision-check": {
+   "name": "Bid Revision Check",
+   "category": "Cost Estimation & Quantity Takeoff",
+   "stars": null,
+   "archived": false
+  },
   "bidbacker-bid-deadline-calculator": {
    "name": "Bidbacker Bid Deadline Calculator",
    "category": "Project Management & Scheduling",
@@ -229,6 +235,12 @@
    "name": "BimDown",
    "category": "BIM (Building Information Modeling)",
    "stars": 19,
+   "archived": false
+  },
+  "bimlyte": {
+   "name": "Bimlyte",
+   "category": "BIM (Building Information Modeling)",
+   "stars": null,
    "archived": false
   },
   "bimpedia": {
@@ -951,6 +963,12 @@
    "stars": 1,
    "archived": false
   },
+  "ifc-revision-globalid-inventory-check": {
+   "name": "IFC revision GlobalId inventory check",
+   "category": "BIM (Building Information Modeling)",
+   "stars": 1,
+   "archived": false
+  },
   "ifc4-x-development": {
    "name": "IFC4.x-development",
    "category": "BIM (Building Information Modeling)",
@@ -1242,7 +1260,7 @@
   "open-pdf-studio": {
    "name": "Open PDF Studio",
    "category": "Project Management & Scheduling",
-   "stars": 1540,
+   "stars": 1541,
    "archived": false
   },
   "open-rmf-robotics-middleware-framework": {
@@ -1326,7 +1344,7 @@
   "openproject": {
    "name": "OpenProject",
    "category": "Project Management & Scheduling",
-   "stars": 18296,
+   "stars": 18298,
    "archived": false
   },
   "openquake-engine": {
