@@ -228,6 +228,10 @@ AECO stands for Architecture, Engineering, Construction, and Operations. It refe
   Free browser-based IFC viewer, BCF 2.1/3.0 issue manager and IDS 1.0 validator for IFC2x3, IFC4 and IFC4.3 models. All three work together in one project, with a project dashboard, configurable PDF reports, and Excel export.
   *Website: [bimlyte.com](https://www.bimlyte.com/)*
 
+- **IFC revision GlobalId inventory check**
+  Compares two CSV inventories by independent authoring keys to flag changed or duplicate IFC GlobalIds and elements listed in only one revision. It runs locally in a browser and reports row positions for review, without reading IFC geometry.
+  *Website: [kit.chcbz.net](https://kit.chcbz.net/tools/ifc-revision-globalid-inventory-review/) · GitHub: [chcbz/kit](https://github.com/chcbz/kit)*
+
 ## CAD (Computer-Aided Design)
 
 - **FreeCAD**
