@@ -1198,6 +1198,14 @@ AECO stands for Architecture, Engineering, Construction, and Operations. It refe
   CC BY 4.0 documentation toolkit for carrying one aluminium composite panel project record through technical-submittal, pre-fabrication, finish-control, receiving, handover and first-panel review stages. Includes reusable Markdown and CSV records, a worked hypothetical example and automated link and interface checks.
   *GitHub: [jacobzrkl-dot/acp-pre-fabrication-checklist](https://github.com/jacobzrkl-dot/acp-pre-fabrication-checklist)*
 
+- **msp-export**
+  Pure-Python (MIT) parser for Microsoft Project binary `.mpp` and XML schedule files that exports tasks, resources, assignments, and dependencies to JSON without requiring Java or Microsoft Project.
+  *GitHub: [andrewbergsma/msp-export](https://github.com/andrewbergsma/msp-export)*
+
+- **Zea 4D Schedule Viewer**
+  Open-source (MIT) web-based 4D BIM schedule visualization demo built on Zea Engine that links construction schedule activities to building model components over time.
+  *GitHub: [ZeaInc/4d-schedule-viewer](https://github.com/ZeaInc/4d-schedule-viewer)*
+
 ## Cost Estimation & Quantity Takeoff
 
 - **BidWright**

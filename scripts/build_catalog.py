@@ -56,6 +56,9 @@ TAG_PATTERNS: list[tuple[str, re.Pattern[str]]] = [
     ("AI/LLM", re.compile(r"\b(?:ai|llm|agent|rag)\b", re.I)),
     ("GIS", re.compile(r"\bgis\b|geospatial|qgis|gdal", re.I)),
     ("Cost/BOQ", re.compile(r"\bboq\b|takeoff|estimat|cost", re.I)),
+    ("4D", re.compile(r"\b4d\b|ifcworkschedule|ifctask|4d/5d", re.I)),
+    ("Scheduling", re.compile(r"schedul|gantt|critical path|\bcpm\b|earned value|dcma", re.I)),
+    ("P6/XER", re.compile(r"\bxer\b|primavera|\bp6\b|\.mpp\b|\bmpxj\b", re.I)),
 ]
 
 

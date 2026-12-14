@@ -986,6 +986,30 @@
       "bytes": 3642,
       "sha256": "414da8c4c4dbae21a4be45ece5cc0c457da0e5e9ee68374a1463aed8f5bccbe5",
       "verified_at": "2026-12-10"
+    },
+    {
+      "id": "bsi-ifc4-construction-scheduling-task",
+      "name": "Construction Scheduling Task (IFC4 IfcWorkSchedule & IfcTask)",
+      "source_entry": null,
+      "repository": "https://github.com/buildingSMART/IFC4.x-specification-models",
+      "commit": "6ccd7b3991ae44255e82dd6f73b150389ca55637",
+      "path": "models/construction-scheduling/construction-scheduling-task/construction-scheduling-task.ifc",
+      "url_pinned": "https://raw.githubusercontent.com/buildingSMART/IFC4.x-specification-models/6ccd7b3991ae44255e82dd6f73b150389ca55637/models/construction-scheduling/construction-scheduling-task/construction-scheduling-task.ifc",
+      "url_landing": "https://github.com/buildingSMART/IFC4.x-specification-models/tree/6ccd7b3991ae44255e82dd6f73b150389ca55637/models/construction-scheduling/construction-scheduling-task",
+      "format": "ifc",
+      "schema": "IFC4",
+      "discipline": "scheduling",
+      "licence": "CC-BY-4.0",
+      "tier": "A",
+      "commercial_ok": true,
+      "derivatives_ok": true,
+      "attribution": "buildingSMART International Ltd., CC BY 4.0 (github.com/buildingSMART/IFC4.x-specification-models).",
+      "expected_result": null,
+      "used_in": [],
+      "note": "Official buildingSMART IFC4 specification example containing IfcWorkSchedule, IfcTask, and IfcRelAssignsToControl links for 4D scheduling.",
+      "bytes": 18874,
+      "sha256": "abbb30934dd36ea1370d7464300cd5a33c85ebd438ab10ed2fd258823514fb7d",
+      "verified_at": "2026-12-14"
     }
   ]
 }
